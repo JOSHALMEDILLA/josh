@@ -1,0 +1,163 @@
+:root {
+  --gold: #f6bb10;
+  --gold-bright: #ffe046;
+  --orange: #f24b00;
+  --orange-deep: #d91f00;
+  --red: #bf1013;
+  --white: #f6f3ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(255, 234, 94, 0.9) 0%, rgba(255, 216, 40, 0.65) 18%, rgba(255, 216, 40, 0) 38%),
+    linear-gradient(180deg, #c71912 0%, #f34d00 16%, #f34d00 24%, #f6b107 24%, #ffc80f 100%);
+  color: #2a1200;
+}
+
+.login-page {
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: flex-start;
+  padding: 18px 48px 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  width: 175px;
+  height: 150px;
+  object-fit: contain;
+  display: block;
+}
+
+.brand-copy {
+  max-width: 240px;
+  font-size: clamp(1.35rem, 2.1vw, 2.2rem);
+  font-weight: 900;
+  line-height: 1.02;
+  color: #f4c229;
+}
+
+.form-section {
+  display: flex;
+  justify-content: center;
+  padding: 14px 20px 48px;
+}
+
+.login-card {
+  width: min(100%, 475px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 34px 44px 34px;
+  border-radius: 34px;
+  background: linear-gradient(180deg, #c10d17 0%, #db1e00 48%, #f24b00 100%);
+  box-shadow: 0 22px 44px rgba(125, 39, 0, 0.2);
+}
+
+.login-card h1 {
+  margin: 0 0 4px;
+  color: var(--white);
+  font-size: clamp(2.6rem, 4vw, 3.5rem);
+  line-height: 1.08;
+  font-weight: 900;
+  text-align: center;
+}
+
+.field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f6c54d;
+}
+
+.field input {
+  width: 100%;
+  height: 56px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 28px;
+  font-size: 1rem;
+  color: #fff1c2;
+  background: linear-gradient(180deg, #b90f17 0%, #d62300 48%, #ff5400 100%);
+  box-shadow: inset 0 8px 12px rgba(160, 18, 0, 0.35);
+}
+
+.submit {
+  margin-top: 8px;
+  border: 0;
+  border-radius: 999px;
+  min-width: 138px;
+  padding: 13px 24px;
+  background: #050505;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.account-copy {
+  margin: 22px 0 0;
+  font-size: 1.05rem;
+  color: #1f1000;
+}
+
+.create-account,
+.admin-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 194px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.create-account {
+  background: rgba(255, 255, 255, 0.92);
+  color: #111;
+}
+
+.admin-link {
+  background: #6d0808;
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    padding: 18px 20px 10px;
+  }
+
+  .brand {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-section {
+    padding: 10px 20px 36px;
+  }
+
+  .login-card {
+    padding: 26px 20px 28px;
+  }
+}

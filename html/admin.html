@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Log In | Manoy's Lechon House</title>
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <main class="admin-page">
+    <header class="topbar">
+      <div class="brand">
+        <img class="logo" src="/pictures/logo.png" alt="Manoy's Lechon House logo">
+        <div class="brand-copy">Manoy's Lechon<br>House</div>
+      </div>
+    </header>
+
+    <section class="form-section" aria-label="Admin log in form">
+      <form class="admin-card" action="/customers" method="get">
+        <h1>Admin Log In</h1>
+
+        <label class="field" for="admin-name">
+          <span>Admin Name</span>
+          <input id="admin-name" name="admin_name" type="text" required>
+        </label>
+
+        <label class="field" for="admin-password">
+          <span>Admin Password</span>
+          <input id="admin-password" name="admin_password" type="password" required>
+        </label>
+
+        <button class="submit" type="submit">Admin Log In</button>
+        <a class="back-link" href="/login">Back to Customer Log In</a>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/html/index.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/html/login.html"
+    },
+    {
+      "source": "/signup",
+      "destination": "/html/signup.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/html/admin.html"
+    },
+    {
+      "source": "/customers",
+      "destination": "/html/customers.html"
+    },
+    {
+      "source": "/login-success",
+      "destination": "/html/login-success.html"
+    },
+    {
+      "source": "/signup-success",
+      "destination": "/html/signup-success.html"
+    }
+  ]
+}

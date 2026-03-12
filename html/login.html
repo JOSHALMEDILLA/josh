@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In | Manoy's Lechon House</title>
+  <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+  <main class="login-page">
+    <header class="topbar">
+      <div class="brand">
+        <img class="logo" src="/pictures/logo.png" alt="Manoy's Lechon House logo">
+        <div class="brand-copy">Manoy's Lechon<br>House</div>
+      </div>
+    </header>
+
+    <section class="form-section" aria-label="Log in form">
+      <form class="login-card" action="/login-success" method="get">
+        <h1>Manoy's Lechon House</h1>
+
+        <label class="field" for="login-email">
+          <span>Email</span>
+          <input id="login-email" name="email" type="email" required>
+        </label>
+
+        <label class="field" for="login-password">
+          <span>Password</span>
+          <input id="login-password" name="password" type="password" required>
+        </label>
+
+        <button class="submit" type="submit">Log in</button>
+
+        <p class="account-copy">Want to open an account?</p>
+        <a class="create-account" href="/signup">Create an Account</a>
+        <a class="admin-link" href="/admin">Admin Log In</a>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

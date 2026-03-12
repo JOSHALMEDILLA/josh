@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | Manoy's Lechon House</title>
+  <link rel="stylesheet" href="/css/signup.css">
+</head>
+<body>
+  <main class="signin-page">
+    <header class="topbar">
+      <div class="brand">
+        <img class="logo" src="/pictures/logo.png" alt="Manoy's Lechon House logo">
+        <div class="brand-copy">Manoy's Lechon<br>House</div>
+      </div>
+      <a class="login" href="/login">Log in</a>
+    </header>
+
+    <section class="form-section" aria-label="Sign in form">
+      <form class="signin-card" action="/signup-success" method="get">
+        <h1>Sign In</h1>
+
+        <label class="sr-only" for="first-name">First Name</label>
+        <input id="first-name" name="first_name" type="text" placeholder="First Name" required>
+
+        <label class="sr-only" for="last-name">Last Name</label>
+        <input id="last-name" name="last_name" type="text" placeholder="Last Name" required>
+
+        <label class="sr-only" for="phone-number">Phone Number</label>
+        <input id="phone-number" name="phone_number" type="tel" placeholder="Phone Number">
+
+        <label class="sr-only" for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Password" required>
+
+        <label class="sr-only" for="address">Address</label>
+        <input id="address" name="address" type="text" placeholder="Address">
+
+        <label class="sr-only" for="email-address">Email Address</label>
+        <input id="email-address" name="email_address" type="email" placeholder="Email Address" required>
+
+        <button class="submit" type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
